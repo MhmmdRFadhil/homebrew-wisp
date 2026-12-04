@@ -1,6 +1,6 @@
 cask "wisp" do
-  version "1.5.0"
-  sha256 "10b8e87595913611f85772cb9d83d1280d4885cc3eed2c159c2cdff046634984"
+  version "1.5.1"
+  sha256 "904f128f7c90b092b60d16259d5af3cbfcfaf4bb99ff794feb185e427be12ee2"
 
   url "https://github.com/MhmmdRFadhil/wisp-releases/releases/download/v#{version}/Wisp-#{version}.dmg"
   name "Wisp"
